@@ -3,13 +3,17 @@
 -e .
 annotated-types==0.7.0
     # via pydantic
-anyio==4.12.1
+anyio==4.12.1 ; python_full_version < '3.10'
+    # via
+    #   httpx
+    #   opendocrouter
+anyio==4.16.0 ; python_full_version >= '3.10'
     # via
     #   httpx
     #   opendocrouter
 backports-asyncio-runner==1.2.0 ; python_full_version < '3.11'
     # via pytest-asyncio
-certifi==2026.1.4
+certifi==2026.10.23
     # via
     #   httpcore
     #   httpx
@@ -32,7 +36,7 @@ httpx==0.28.1
     # via
     #   opendocrouter
     #   respx
-idna==3.11
+idna==3.20
     # via
     #   anyio
     #   httpx
@@ -62,7 +66,7 @@ pydantic==2.12.5
     # via opendocrouter
 pydantic-core==2.41.5
     # via pydantic
-pygments==2.19.2
+pygments==2.21.0
     # via
     #   pytest
     #   rich
@@ -71,7 +75,7 @@ pytest==8.4.2 ; python_full_version < '3.10'
     # via
     #   pytest-asyncio
     #   pytest-xdist
-pytest==9.0.2 ; python_full_version >= '3.10'
+pytest==9.2.0 ; python_full_version >= '3.10'
     # via
     #   pytest-asyncio
     #   pytest-xdist
@@ -93,7 +97,7 @@ tomli==2.4.0 ; python_full_version < '3.11'
     # via
     #   mypy
     #   pytest
-typing-extensions==4.15.0
+typing-extensions==4.16.0
     # via
     #   anyio
     #   exceptiongroup
